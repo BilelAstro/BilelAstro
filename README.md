@@ -27,7 +27,7 @@ I value interfaces that make complex workflows understandable, documentation tha
 
 ### Contact
 
-For collaborations, product work, or commercial software inquiries, visit [Orzint.com](https://orzint.com) or open a discussion in the relevant repository.
+For collaborations, product work, or commercial software inquiries, email [bileljammazi6@gmail.com](mailto:bileljammazi6@gmail.com) or open a discussion in the relevant repository.
 
 ---
 
