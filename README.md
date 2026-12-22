@@ -8,12 +8,12 @@ Stack: React · TypeScript · Vite · Node.js · Python · Electron · Three.js 
 
 ## Selected work
 
-- [ObjectOS](https://github.com/bilel11111/objectos) — Android home inventory: scan what you own, track warranties, maintenance and value. On-device OCR, no account, no cloud.
+- [ObjectOS](https://github.com/BilelAstro/objectos) — Android home inventory: scan what you own, track warranties, maintenance and value. On-device OCR, no account, no cloud.
 - [AgentMesh](https://moonlit-babka-111574.netlify.app/) — permissions, approvals and hash-chained audit logs for AI agents. Live demo.
 - PortAtlas — one command to see every dev port, its project, stack and git state. Publishing next.
-- [MeshForge AI](https://github.com/bilel11111/meshforge-ai) — AI-assisted 3D workflows
-- [FiberTrack IQ](https://github.com/bilel11111/fibertrack-iq) — FTTH network operations
-- [DocuVision Electron](https://github.com/bilel11111/docuvision-electron) — OCR and document intelligence
+- [MeshForge AI](https://github.com/BilelAstro/meshforge-ai) — AI-assisted 3D workflows
+- [FiberTrack IQ](https://github.com/BilelAstro/fibertrack-iq) — FTTH network operations
+- [DocuVision Electron](https://github.com/BilelAstro/docuvision-electron) — OCR and document intelligence
 - Nexus AI v2 — Gemma / Ollama / ComfyUI
 - [orzint.com](https://orzint.com) — 3D platform
 
